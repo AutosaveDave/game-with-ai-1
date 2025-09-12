@@ -260,5 +260,6 @@ The game requires the following:
                 - `notableEncounters`: *(optional)* An array of tuples. Each tuple should contain a reference to a document in the `locations` collection and a brief description of a notable encounter with the eldritch entity that took place at that location as a string.
         
     3. **Firebase Real-Time Database**: The project should use Firebase Real-Time Database for game lobbies and game sessions.
+    
     4. **Firebase Cloud Functions**: The project should use Firebase Cloud Functions for any interactions with the real-time database and Firestore database.
     5. **Firebase Authentication**: The project should use Firebase Authentication to authenticate users.
